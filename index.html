@@ -1,0 +1,965 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SLY SHOP – প্রিমিয়াম বাংলাদেশি ফ্যাশন ব্র্যান্ড</title>
+    <meta
+      name="description"
+      content="SLY SHOP বাংলাদেশের অন্যতম বিশ্বস্ত ও প্রিমিয়াম ফ্যাশন ব্র্যান্ড। আধুনিক রুচি, আভিজাত্য এবং সর্বোচ্চ মানের কাপড়ের নিশ্চয়তায় আমরা অঙ্গীকারবদ্ধ।"
+    />
+    <meta property="og:title" content="SLY SHOP – প্রিমিয়াম বাংলাদেশি ফ্যাশন ব্র্যান্ড" />
+    <meta
+      property="og:description"
+      content="SLY SHOP বাংলাদেশের অন্যতম বিশ্বস্ত ও প্রিমিয়াম ফ্যাশন ব্র্যান্ড। ছেলেদের, মেয়েদের এবং বাচ্চাদের প্রিমিয়াম কালেকশন।"
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body id="top">
+    <!-- Toast Notification Container -->
+    <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- =========================================================
+         CUSTOMER STOREFRONT VIEW
+    ========================================================== -->
+    <div id="storefront-view" class="storefront-shell">
+      <!-- A. Top Navigation & Search Bar (At the very top) -->
+      <header class="site-header">
+        <div class="container header-inner">
+          <!-- Brand Wordmark -->
+          <a href="#top" class="brand-wordmark" id="header-store-name">SLY SHOP</a>
+
+          <!-- Search Bar with Search Icon -->
+          <form id="search-form" class="top-search-bar" role="search" aria-label="পণ্য অনুসন্ধান">
+            <span class="search-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </span>
+            <label for="product-search-input" class="sr-only">পছন্দের পোশাক খুঁজুন</label>
+            <input
+              type="search"
+              id="product-search-input"
+              class="search-input"
+              placeholder="নাম দিয়ে পোশাক খুঁজুন..."
+              autocomplete="off"
+            />
+            <button
+              type="button"
+              id="clear-search-btn"
+              class="clear-search-btn hidden"
+              aria-label="অনুসন্ধান মুছুন"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+              </svg>
+            </button>
+          </form>
+
+          <!-- Primary Header Action -->
+          <div class="header-actions">
+            <button type="button" id="open-admin-btn" class="btn-outline-gold header-admin-btn">
+              অ্যাডমিন প্যানেল
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main>
+        <!-- B. Large Responsive 16:9 Promotional Banner -->
+        <section class="banner-section" aria-label="প্রচারমূলক ব্যানার">
+          <div class="container">
+            <div class="banner-frame" id="banner-frame">
+              <div id="banner-slides" class="banner-slides">
+                <!-- Active banner injected dynamically; clean editorial fallback -->
+                <article class="banner-slide is-active">
+                  <img
+                    src="./src/assets/images/slyshop_hero_banner_1797457461157.jpg"
+                    alt="SLY SHOP প্রিমিয়াম ফ্যাশন কালেকশন"
+                    class="banner-image"
+                    referrerpolicy="no-referrer"
+                  />
+                  <div class="banner-scrim"></div>
+                  <div class="banner-caption">
+                    <p class="banner-kicker">নতুন কালেকশন</p>
+                    <h1 class="banner-title">আভিজাত্য ও আধুনিক রুচির অনন্য সমন্বয়</h1>
+                    <a href="#products-section" class="btn-champagne banner-cta">সংগ্রহ দেখুন</a>
+                  </div>
+                </article>
+              </div>
+              <button
+                type="button"
+                id="banner-prev-btn"
+                class="banner-nav-btn banner-prev hidden"
+                aria-label="আগের ব্যানার"
+              >
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+              </button>
+              <button
+                type="button"
+                id="banner-next-btn"
+                class="banner-nav-btn banner-next hidden"
+                aria-label="পরের ব্যানার"
+              >
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </button>
+              <div id="banner-dots" class="banner-dots hidden" role="tablist" aria-label="ব্যানার স্লাইড"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- C. Product Categories -->
+        <section class="categories-section" aria-label="পণ্য ক্যাটাগরি">
+          <div class="container">
+            <div class="category-bar" role="tablist" aria-label="ক্যাটাগরি ফিল্টার">
+              <button type="button" class="category-btn is-active" data-category="সব" role="tab" aria-selected="true">
+                সব
+              </button>
+              <button type="button" class="category-btn" data-category="ছেলেদের" role="tab" aria-selected="false">
+                ছেলেদের
+              </button>
+              <button type="button" class="category-btn" data-category="মেয়েদের" role="tab" aria-selected="false">
+                মেয়েদের
+              </button>
+              <button type="button" class="category-btn" data-category="বাচ্চাদের" role="tab" aria-selected="false">
+                বাচ্চাদের
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- D & E. Section Heading & Product Display -->
+        <section id="products-section" class="products-section">
+          <div class="container">
+            <div class="section-header-row">
+              <div>
+                <h2 class="section-heading">আমাদের প্রিমিয়াম কাপড়</h2>
+                <p id="products-count-meta" class="section-meta">লোড হচ্ছে...</p>
+              </div>
+              <button type="button" id="reset-filters-btn" class="text-link-gold hidden">
+                ফিল্টার রিসেট করুন
+              </button>
+            </div>
+
+            <!-- Loading Skeleton -->
+            <div id="products-loading" class="products-grid" aria-busy="true">
+              <div class="product-skeleton"></div>
+              <div class="product-skeleton"></div>
+              <div class="product-skeleton"></div>
+              <div class="product-skeleton"></div>
+            </div>
+
+            <!-- Friendly Empty State -->
+            <div id="products-empty" class="empty-state hidden">
+              <div class="empty-state-icon" aria-hidden="true">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M20.38 3.46L16 2a4 4 0 01-8 0L3.62 3.46a2 2 0 00-1.34 2.23l.58 3.47a1 1 0 00.99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 002-2V10h2.15a1 1 0 00.99-.84l.58-3.47a2 2 0 00-1.34-2.23z"></path>
+                </svg>
+              </div>
+              <h3 id="empty-state-title" class="empty-state-title">এখনো কোনো পণ্য পাওয়া যায়নি</h3>
+              <p id="empty-state-desc" class="empty-state-desc">
+                শীঘ্রই আমাদের নতুন প্রিমিয়াম ফ্যাশন কালেকশন যুক্ত করা হবে।
+              </p>
+              <button type="button" id="empty-reset-btn" class="btn-outline-gold hidden">
+                সব পণ্য দেখুন
+              </button>
+            </div>
+
+            <!-- Dynamic Product Grid (2 per row on mobile, desktop-friendly) -->
+            <div id="products-grid" class="products-grid hidden"></div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Website Footer (Exact Bengali Content) -->
+      <footer class="site-footer">
+        <div class="container footer-grid">
+          <div class="footer-brand-col">
+            <h3 class="footer-brand-title" id="footer-store-name">SLY SHOP</h3>
+            <p class="footer-about" id="footer-about-text">
+              SLY SHOP বাংলাদেশের অন্যতম বিশ্বস্ত ও প্রিমিয়াম ফ্যাশন ব্র্যান্ড। আধুনিক রুচি, আভিজাত্য এবং সর্বোচ্চ মানের কাপড়ের নিশ্চয়তায় আমরা অঙ্গীকারবদ্ধ।
+            </p>
+            <p class="footer-location" id="footer-address-text">সিলেট, মৌলভীবাজার, জুড়ী</p>
+          </div>
+
+          <div class="footer-links-col">
+            <h4 class="footer-col-heading">গুরুত্বপূর্ণ তথ্য</h4>
+            <ul class="footer-link-list">
+              <li><button type="button" class="footer-info-link" data-policy="about">About SLY SHOP</button></li>
+              <li><button type="button" class="footer-info-link" data-policy="delivery">Delivery Information</button></li>
+              <li><button type="button" class="footer-info-link" data-policy="return">Return Policy</button></li>
+              <li><button type="button" class="footer-info-link" data-policy="privacy">Privacy Policy</button></li>
+              <li><button type="button" class="footer-info-link" data-policy="terms">Terms &amp; Conditions</button></li>
+            </ul>
+          </div>
+
+          <div class="footer-delivery-col">
+            <h4 class="footer-col-heading">ডেলিভারি ও পেমেন্ট</h4>
+            <ul class="footer-plain-list">
+              <li>সারা বাংলাদেশে Home Delivery</li>
+              <li>ঢাকার ভিতরে: <span id="footer-inside-dhaka" class="tabular-nums">৭০</span> টাকা</li>
+              <li>ঢাকার বাইরে: <span id="footer-outside-dhaka" class="tabular-nums">১৩০</span> টাকা</li>
+              <li>Cash on Delivery (ক্যাশ অন ডেলিভারি)</li>
+            </ul>
+          </div>
+
+          <div class="footer-contact-col">
+            <h4 class="footer-col-heading">Contact Us</h4>
+            <p class="footer-contact-desc">যেকোনো প্রয়োজনে সরাসরি কল বা WhatsApp করুন:</p>
+            <a href="tel:01343030051" id="footer-phone-link" class="footer-phone-number tabular-nums">
+              01343030051
+            </a>
+            <div class="footer-contact-actions">
+              <a
+                href="https://wa.me/8801343030051"
+                id="footer-whatsapp-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-outline-gold btn-sm"
+              >
+                WhatsApp চ্যাট
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <div class="container footer-bottom-inner">
+            <p>&copy; <span id="footer-year">2026</span> <span id="footer-copy-brand">SLY SHOP</span>. সর্বস্বত্ব সংরক্ষিত।</p>
+          </div>
+        </div>
+      </footer>
+
+      <!-- Floating WhatsApp Button (Bottom-Right) -->
+      <a
+        href="https://wa.me/8801343030051"
+        id="floating-whatsapp-btn"
+        class="floating-whatsapp"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="WhatsApp-এ সরাসরি যোগাযোগ করুন (01343030051)"
+      >
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.531.078-1.203.109-1.938-.125-.453-.141-1.031-.344-1.766-.656-3.094-1.344-5.109-4.469-5.266-4.672-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.313.625-.391.828-.391.203 0 .422.016.609.016.188 0 .453-.078.703.531.266.625.891 2.172.969 2.328.078.156.125.344.031.547-.094.203-.141.328-.297.5-.156.172-.328.391-.469.531-.156.156-.313.328-.141.641.172.313.781 1.297 1.688 2.094 1.156 1.031 2.125 1.344 2.438 1.5.313.156.484.125.672-.078.188-.203.781-.906.984-1.219.203-.313.422-.266.703-.156.281.109 1.797.844 2.109 1 .313.156.516.234.594.359.078.125.078.734-.172 1.438z"/>
+        </svg>
+        <span class="floating-whatsapp-label">WhatsApp</span>
+      </a>
+    </div>
+
+    <!-- =========================================================
+         PRODUCT DETAILS MODAL (বিস্তারিত দেখুন)
+    ========================================================== -->
+    <div id="product-detail-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="detail-modal-title">
+      <div class="modal-panel modal-panel-lg">
+        <button type="button" class="modal-close-btn" id="close-detail-modal" aria-label="বিস্তারিত বন্ধ করুন">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+        <div class="detail-layout">
+          <div class="detail-gallery-col">
+            <div class="detail-media-box">
+              <img id="detail-image" src="" alt="" class="detail-image" referrerpolicy="no-referrer" />
+              <div id="detail-image-fallback" class="image-fallback hidden">SLY SHOP</div>
+              <button
+                type="button"
+                id="detail-prev-img"
+                class="detail-nav-btn detail-nav-prev hidden"
+                aria-label="আগের ছবি"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+              </button>
+              <button
+                type="button"
+                id="detail-next-img"
+                class="detail-nav-btn detail-nav-next hidden"
+                aria-label="পরের ছবি"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+              </button>
+            </div>
+            <div id="detail-gallery-bar" class="detail-gallery-bar hidden">
+              <span class="detail-gallery-label">পণ্যের ছবি গ্যালারি</span>
+              <span id="detail-img-counter" class="detail-img-counter tabular-nums">1 / 1</span>
+            </div>
+            <div id="detail-thumbs" class="detail-thumbs hidden" role="list" aria-label="পণ্যের ছবি থাম্বনেইল"></div>
+          </div>
+          <div class="detail-info-box">
+            <p id="detail-category" class="detail-category"></p>
+            <h2 id="detail-modal-title" class="detail-title"></h2>
+            <div id="detail-price-row" class="detail-price-row"></div>
+            <p id="detail-description" class="detail-description"></p>
+
+            <div class="detail-specs">
+              <div class="detail-spec-group">
+                <span class="detail-spec-label">উপলব্ধ সাইজ:</span>
+                <div id="detail-sizes" class="detail-spec-values"></div>
+              </div>
+              <div class="detail-spec-group">
+                <span class="detail-spec-label">উপলব্ধ রং:</span>
+                <div id="detail-colors" class="detail-spec-values"></div>
+              </div>
+            </div>
+
+            <div class="detail-actions">
+              <button type="button" id="detail-order-btn" class="btn-primary-gold btn-full">
+                অর্ডার করুন
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- =========================================================
+         ORDER MODAL (অর্ডার করুন)
+    ========================================================== -->
+    <div id="order-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="order-modal-title">
+      <div class="modal-panel modal-panel-lg">
+        <button type="button" class="modal-close-btn" id="close-order-modal" aria-label="অর্ডার ফর্ম বন্ধ করুন">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+
+        <!-- Order Form View -->
+        <div id="order-form-container">
+          <div class="modal-header-clean">
+            <p class="modal-kicker">দ্রুত অর্ডার</p>
+            <h2 id="order-modal-title" class="modal-title">অর্ডার ফর্ম পূরণ করুন</h2>
+          </div>
+
+          <div class="order-product-banner">
+            <img id="order-product-img" src="" alt="" class="order-thumb" referrerpolicy="no-referrer" />
+            <div class="order-product-meta">
+              <h3 id="order-product-name" class="order-product-title"></h3>
+              <p id="order-product-price" class="order-product-unit tabular-nums"></p>
+            </div>
+          </div>
+
+          <form id="checkout-form" class="checkout-form" novalidate>
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label for="order-name" class="form-label">১. নাম *</label>
+                <input type="text" id="order-name" class="form-control" placeholder="আপনার পূর্ণ নাম লিখুন" required minlength="2" maxlength="100" />
+              </div>
+              <div class="form-group">
+                <label for="order-phone" class="form-label">২. মোবাইল নাম্বার *</label>
+                <input type="tel" id="order-phone" class="form-control" placeholder="01XXXXXXXXX" required maxlength="16" />
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label for="order-district" class="form-label">৩. জেলা *</label>
+                <input type="text" id="order-district" list="bd-districts-list" class="form-control" placeholder="যেমন: ঢাকা বা সিলেট" required minlength="2" maxlength="80" />
+                <datalist id="bd-districts-list">
+                  <option value="ঢাকা"></option>
+                  <option value="সিলেট"></option>
+                  <option value="মৌলভীবাজার"></option>
+                  <option value="চট্টগ্রাম"></option>
+                  <option value="গাজীপুর"></option>
+                  <option value="নারায়ণগঞ্জ"></option>
+                  <option value="কুমিল্লা"></option>
+                  <option value="রাজশাহী"></option>
+                  <option value="খুলনা"></option>
+                  <option value="বরিশাল"></option>
+                  <option value="রংপুর"></option>
+                  <option value="ময়মনসিংহ"></option>
+                  <option value="হবিগঞ্জ"></option>
+                  <option value="সুনামগঞ্জ"></option>
+                </datalist>
+              </div>
+              <div class="form-group">
+                <label for="order-thana" class="form-label">৪. থানা / উপজেলা *</label>
+                <input type="text" id="order-thana" class="form-control" placeholder="যেমন: জুড়ী বা ধানমন্ডি" required minlength="2" maxlength="80" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="order-address" class="form-label">৫. সম্পূর্ণ ঠিকানা *</label>
+              <textarea id="order-address" class="form-control" rows="2" placeholder="বাসা নং, রোড নং, গ্রাম/মহল্লা লিখুন" required minlength="5" maxlength="400"></textarea>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-group">
+                <span class="form-label">৬. সাইজ নির্বাচন *</span>
+                <div id="order-size-options" class="option-selector-group" role="radiogroup" aria-label="সাইজ নির্বাচন">
+                  <button type="button" class="option-btn" data-size="M">M</button>
+                  <button type="button" class="option-btn" data-size="L">L</button>
+                  <button type="button" class="option-btn" data-size="XL">XL</button>
+                  <button type="button" class="option-btn" data-size="XXL">XXL</button>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <span class="form-label">৭. রং নির্বাচন *</span>
+                <div id="order-color-options" class="option-selector-group" role="radiogroup" aria-label="রং নির্বাচন"></div>
+              </div>
+            </div>
+
+            <div class="form-grid-2">
+              <div class="form-group">
+                <label for="order-quantity" class="form-label">৮. পরিমাণ *</label>
+                <div class="qty-stepper">
+                  <button type="button" id="qty-minus-btn" class="qty-btn" aria-label="পরিমাণ কমান">−</button>
+                  <input type="number" id="order-quantity" class="qty-input tabular-nums" value="1" min="1" max="50" required />
+                  <button type="button" id="qty-plus-btn" class="qty-btn" aria-label="পরিমাণ বাড়ান">+</button>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <span class="form-label">৯. পেমেন্ট পদ্ধতি</span>
+                <div class="cod-box">
+                  <input type="radio" id="payment-cod" name="paymentMethod" value="ক্যাশ অন ডেলিভারি" checked readonly />
+                  <label for="payment-cod">ক্যাশ অন ডেলিভারি (পণ্য হাতে পেয়ে টাকা দিন)</label>
+                </div>
+              </div>
+            </div>
+
+            <!-- Delivery Zone Selection -->
+            <div class="form-group">
+              <span class="form-label">ডেলিভারি এলাকা *</span>
+              <div class="delivery-zone-grid" role="radiogroup" aria-label="ডেলিভারি এলাকা">
+                <label class="zone-card">
+                  <input type="radio" name="deliveryZone" value="inside_dhaka" id="zone-inside" />
+                  <span class="zone-card-text">
+                    <strong>ঢাকার ভিতরে</strong>
+                    <span class="tabular-nums"><span id="form-inside-charge">৭০</span> টাকা</span>
+                  </span>
+                </label>
+                <label class="zone-card">
+                  <input type="radio" name="deliveryZone" value="outside_dhaka" id="zone-outside" checked />
+                  <span class="zone-card-text">
+                    <strong>ঢাকার বাইরে</strong>
+                    <span class="tabular-nums"><span id="form-outside-charge">১৩০</span> টাকা</span>
+                  </span>
+                </label>
+              </div>
+            </div>
+
+            <!-- Live Price Summary -->
+            <div class="order-summary-box">
+              <div class="summary-row">
+                <span>পণ্যের মূল্য (<span id="summary-qty" class="tabular-nums">১</span> টি)</span>
+                <span id="summary-subtotal" class="tabular-nums">৳ ০</span>
+              </div>
+              <div class="summary-row">
+                <span>ডেলিভারি চার্জ</span>
+                <span id="summary-delivery" class="tabular-nums">৳ ১৩০</span>
+              </div>
+              <div class="summary-row summary-total">
+                <span>সর্বমোট পরিশোধযোগ্য</span>
+                <span id="summary-total" class="tabular-nums">৳ ০</span>
+              </div>
+            </div>
+
+            <p id="order-form-error" class="form-error hidden" role="alert"></p>
+
+            <button type="submit" id="submit-order-btn" class="btn-primary-gold btn-full btn-lg">
+              অর্ডার নিশ্চিত করুন
+            </button>
+          </form>
+        </div>
+
+        <!-- Order Confirmation View -->
+        <div id="order-confirmation-container" class="order-confirmation hidden">
+          <div class="confirmation-icon" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </div>
+          <h2 class="confirmation-title">আপনার অর্ডারটি সফলভাবে গ্রহণ করা হয়েছে!</h2>
+          <p class="confirmation-subtitle">
+            SLY SHOP-এর সাথে থাকার জন্য ধন্যবাদ। আমাদের প্রতিনিধি শীঘ্রই আপনার সাথে যোগাযোগ করবেন।
+          </p>
+          <div class="confirmation-receipt">
+            <div class="receipt-row">
+              <span>অর্ডার আইডি</span>
+              <strong id="confirm-order-id" class="tabular-nums"></strong>
+            </div>
+            <div class="receipt-row">
+              <span>পণ্য</span>
+              <strong id="confirm-product-name"></strong>
+            </div>
+            <div class="receipt-row">
+              <span>সাইজ ও রং</span>
+              <span id="confirm-variant"></span>
+            </div>
+            <div class="receipt-row">
+              <span>পরিমাণ</span>
+              <span id="confirm-qty" class="tabular-nums"></span>
+            </div>
+            <div class="receipt-row">
+              <span>ঠিকানা</span>
+              <span id="confirm-address"></span>
+            </div>
+            <div class="receipt-row receipt-total">
+              <span>মোট মূল্য (ক্যাশ অন ডেলিভারি)</span>
+              <strong id="confirm-total" class="tabular-nums"></strong>
+            </div>
+          </div>
+          <button type="button" id="confirmation-done-btn" class="btn-primary-gold">
+            কেনাকাটা চালিয়ে যান
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- =========================================================
+         POLICY / INFO MODAL (Footer Links)
+    ========================================================== -->
+    <div id="policy-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="policy-modal-title">
+      <div class="modal-panel modal-panel-md">
+        <button type="button" class="modal-close-btn" id="close-policy-modal" aria-label="তথ্য বন্ধ করুন">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+        <div class="modal-header-clean">
+          <p class="modal-kicker">SLY SHOP তথ্য</p>
+          <h2 id="policy-modal-title" class="modal-title"></h2>
+        </div>
+        <div id="policy-modal-body" class="policy-body"></div>
+      </div>
+    </div>
+
+    <!-- =========================================================
+         SEPARATE ADMIN DASHBOARD VIEW
+    ========================================================== -->
+    <div id="admin-view" class="admin-shell hidden">
+      <!-- Admin Login View -->
+      <section id="admin-login-section" class="admin-login-wrap">
+        <div class="admin-login-card">
+          <div class="admin-login-header">
+            <span class="admin-brand-mark">SLY SHOP</span>
+            <h1 class="admin-login-title">অ্যাডমিন ড্যাশবোর্ড লগইন</h1>
+            <p class="admin-login-subtitle">দোকান, পণ্য, ব্যানার এবং অর্ডার পরিচালনা করতে লগইন করুন</p>
+          </div>
+
+          <form id="admin-login-form" class="admin-login-form" novalidate>
+            <div class="form-group">
+              <label for="admin-username" class="form-label">ইউজারনেম (Username)</label>
+              <input type="text" id="admin-username" class="form-control" placeholder="admin" required autocomplete="username" />
+            </div>
+            <div class="form-group">
+              <label for="admin-password" class="form-label">পাসওয়ার্ড (Password)</label>
+              <input type="password" id="admin-password" class="form-control" placeholder="••••••••" required autocomplete="current-password" />
+            </div>
+            <p id="admin-login-error" class="form-error hidden" role="alert"></p>
+            <button type="submit" id="admin-login-submit" class="btn-primary-gold btn-full">
+              অ্যাডমিন লগইন করুন
+            </button>
+          </form>
+
+          <div class="login-divider"><span>অথবা Firebase Google Admin</span></div>
+
+          <button type="button" id="google-admin-signin-btn" class="btn-google-auth btn-full">
+            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+              <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z"/>
+              <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24z"/>
+              <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14z"/>
+              <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96z"/>
+            </svg>
+            Google দিয়ে অ্যাডমিন সাইন-ইন (slyshopuk@gmail.com)
+          </button>
+
+          <div class="admin-login-footer">
+            <button type="button" id="back-to-store-from-login" class="text-link-gold">
+              &larr; স্টোরফ্রন্টে ফিরে যান
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Authenticated Admin Dashboard Workspace -->
+      <section id="admin-dashboard-section" class="admin-workspace hidden">
+        <aside class="admin-sidebar">
+          <div class="admin-sidebar-brand">
+            <span class="admin-brand-mark">SLY SHOP</span>
+            <span class="admin-subtitle">অ্যাডমিন প্যানেল</span>
+          </div>
+
+          <nav class="admin-nav" aria-label="অ্যাডমিন নেভিগেশন">
+            <button type="button" class="admin-nav-btn is-active" data-admin-tab="overview">ড্যাশবোর্ড</button>
+            <button type="button" class="admin-nav-btn" data-admin-tab="products">পণ্য ব্যবস্থাপনা</button>
+            <button type="button" class="admin-nav-btn" data-admin-tab="banners">ব্যানার ব্যবস্থাপনা</button>
+            <button type="button" class="admin-nav-btn" data-admin-tab="orders">অর্ডার ব্যবস্থাপনা</button>
+            <button type="button" class="admin-nav-btn" data-admin-tab="settings">ওয়েবসাইট সেটিংস</button>
+          </nav>
+
+          <div class="admin-sidebar-footer">
+            <div class="admin-auth-status" id="admin-auth-status-text">সেশন সক্রিয়</div>
+            <button type="button" id="admin-view-store-btn" class="btn-outline-gold btn-full btn-sm">
+              দোকান দেখুন
+            </button>
+            <button type="button" id="admin-logout-btn" class="btn-danger-outline btn-full btn-sm">
+              লগআউট
+            </button>
+          </div>
+        </aside>
+
+        <div class="admin-main">
+          <!-- Firebase Cloud Auth Link Notice (shown if logged in via username/password without Google Auth) -->
+          <div id="admin-google-link-banner" class="admin-notice-bar hidden">
+            <div class="admin-notice-text">
+              <strong>Firebase ক্লাউড সিঙ্ক:</strong> Firestore-এ পণ্য, ব্যানার, অর্ডার ও সেটিংস সেভ/পড়তে অনুমোদিত Google অ্যাডমিন অ্যাকাউন্ট (<code>slyshopuk@gmail.com</code>) দিয়ে সাইন-ইন করুন।
+            </div>
+            <button type="button" id="link-google-admin-btn" class="btn-primary-gold btn-sm">
+              Google Admin সংযুক্ত করুন
+            </button>
+          </div>
+
+          <!-- TAB 1: OVERVIEW -->
+          <div id="admin-tab-overview" class="admin-tab-panel">
+            <div class="admin-page-head">
+              <div>
+                <h1 class="admin-page-title">ড্যাশবোর্ড সারসংক্ষেপ</h1>
+                <p class="admin-page-desc">SLY SHOP স্টোরের রিয়েল-টাইম পরিসংখ্যান ও অর্ডার অবস্থা</p>
+              </div>
+              <div class="admin-head-actions">
+                <button type="button" id="seed-sample-products-btn" class="btn-outline-gold btn-sm hidden">
+                  নমুনা কালেকশন লোড করুন
+                </button>
+              </div>
+            </div>
+
+            <div class="kpi-grid">
+              <div class="kpi-card">
+                <span class="kpi-label">মোট পণ্য</span>
+                <strong id="kpi-total-products" class="kpi-value tabular-nums">0</strong>
+              </div>
+              <div class="kpi-card">
+                <span class="kpi-label">মোট অর্ডার</span>
+                <strong id="kpi-total-orders" class="kpi-value tabular-nums">0</strong>
+              </div>
+              <div class="kpi-card">
+                <span class="kpi-label">পেন্ডিং অর্ডার</span>
+                <strong id="kpi-pending-orders" class="kpi-value tabular-nums">0</strong>
+              </div>
+              <div class="kpi-card">
+                <span class="kpi-label">নিশ্চিত অর্ডার</span>
+                <strong id="kpi-confirmed-orders" class="kpi-value tabular-nums">0</strong>
+              </div>
+              <div class="kpi-card">
+                <span class="kpi-label">ডেলিভারি সম্পন্ন</span>
+                <strong id="kpi-completed-orders" class="kpi-value tabular-nums">0</strong>
+              </div>
+              <div class="kpi-card kpi-card-highlight">
+                <span class="kpi-label">মোট বিক্রি</span>
+                <strong id="kpi-total-sales" class="kpi-value tabular-nums">৳ 0</strong>
+              </div>
+            </div>
+
+            <div class="admin-card">
+              <div class="admin-card-head">
+                <h2>সাম্প্রতিক অর্ডারসমূহ</h2>
+              </div>
+              <div id="overview-recent-orders" class="table-responsive"></div>
+            </div>
+          </div>
+
+          <!-- TAB 2: PRODUCT MANAGEMENT -->
+          <div id="admin-tab-products" class="admin-tab-panel hidden">
+            <div class="admin-page-head">
+              <div>
+                <h1 class="admin-page-title">পণ্য ব্যবস্থাপনা</h1>
+                <p class="admin-page-desc">নতুন পোশাক যোগ করুন, দাম ও ছাড় পরিবর্তন করুন অথবা পণ্য সম্পাদনা করুন</p>
+              </div>
+            </div>
+
+            <div class="admin-card">
+              <div class="admin-card-head">
+                <h2 id="product-form-heading">নতুন পণ্য যোগ করুন</h2>
+                <button type="button" id="cancel-edit-product-btn" class="text-link-gold hidden">সম্পাদনা বাতিল</button>
+              </div>
+
+              <form id="admin-product-form" class="admin-form" novalidate>
+                <input type="hidden" id="prod-edit-id" value="" />
+                <div class="form-grid-2">
+                  <div class="form-group">
+                    <label for="prod-name" class="form-label">পণ্যের নাম *</label>
+                    <input type="text" id="prod-name" class="form-control" placeholder="যেমন: রয়েল গোল্ড সিল্ক পাঞ্জাবি" required maxlength="120" />
+                  </div>
+                  <div class="form-group">
+                    <label for="prod-category" class="form-label">ক্যাটাগরি *</label>
+                    <select id="prod-category" class="form-control" required>
+                      <option value="ছেলেদের">ছেলেদের</option>
+                      <option value="মেয়েদের">মেয়েদের</option>
+                      <option value="বাচ্চাদের">বাচ্চাদের</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-grid-2">
+                  <div class="form-group">
+                    <label for="prod-price" class="form-label">মূল্য (টাকা) *</label>
+                    <input type="number" id="prod-price" class="form-control tabular-nums" placeholder="2500" min="1" max="1000000" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="prod-discount" class="form-label">ডিসকাউন্ট মূল্য (ঐচ্ছিক, ০ = ছাড় নেই)</label>
+                    <input type="number" id="prod-discount" class="form-control tabular-nums" placeholder="2150" min="0" max="1000000" value="0" />
+                  </div>
+                </div>
+
+                <div class="form-grid-2">
+                  <div class="form-group">
+                    <label for="prod-image-file" class="form-label">একাধিক ছবি আপলোড (ডিভাইস থেকে)</label>
+                    <input type="file" id="prod-image-file" class="form-control" accept="image/*" multiple />
+                    <small id="prod-upload-status" class="form-hint">ফোন বা কম্পিউটার থেকে একসাথে ৩–৪টি (সর্বোচ্চ ৮টি) ছবি নির্বাচন করুন</small>
+                  </div>
+                  <div class="form-group">
+                    <label for="prod-image-url" class="form-label">অথবা ছবির URL যোগ করুন (ঐচ্ছিক)</label>
+                    <div class="url-add-row">
+                      <input type="text" id="prod-image-url" class="form-control" placeholder="https://..." maxlength="150000" />
+                      <button type="button" id="prod-add-url-btn" class="btn-outline-gold btn-sm">যোগ করুন</button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <div class="gallery-builder-head">
+                    <span class="form-label">নির্বাচিত পণ্যের ছবি গ্যালারি (<span id="prod-gallery-count" class="tabular-nums">0</span>/8)</span>
+                    <small class="form-hint">ক্রেতাদের জন্য কমপক্ষে ৩–৪টি ছবি যোগ করুন</small>
+                  </div>
+                  <div id="prod-gallery-preview" class="admin-gallery-grid"></div>
+                </div>
+
+                <div class="form-grid-2">
+                  <div class="form-group">
+                    <span class="form-label">উপলব্ধ সাইজ *</span>
+                    <div class="checkbox-row">
+                      <label class="check-item"><input type="checkbox" name="prod-size" value="M" checked /> M</label>
+                      <label class="check-item"><input type="checkbox" name="prod-size" value="L" checked /> L</label>
+                      <label class="check-item"><input type="checkbox" name="prod-size" value="XL" checked /> XL</label>
+                      <label class="check-item"><input type="checkbox" name="prod-size" value="XXL" checked /> XXL</label>
+                    </div>
+                  </div>
+                  <div class="form-group">
+                    <label for="prod-colors" class="form-label">উপলব্ধ রং (কমা দিয়ে আলাদা করুন) *</label>
+                    <input type="text" id="prod-colors" class="form-control" value="আইভরি গোল্ড, শ্যাম্পেন, ক্রিম" required />
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="prod-desc" class="form-label">পণ্যের বিবরণ</label>
+                  <textarea id="prod-desc" class="form-control" rows="3" placeholder="কাপড়ের মান, ডিজাইন ও ফিটিং সম্পর্কে বিস্তারিত লিখুন" maxlength="2000"></textarea>
+                </div>
+
+                <div class="form-group">
+                  <label class="check-item">
+                    <input type="checkbox" id="prod-instock" checked /> স্টকে আছে (In Stock)
+                  </label>
+                </div>
+
+                <button type="submit" id="save-product-btn" class="btn-primary-gold">
+                  পণ্য সেভ করুন
+                </button>
+              </form>
+            </div>
+
+            <div class="admin-card">
+              <div class="admin-card-head">
+                <h2>সকল পণ্যের তালিকা</h2>
+              </div>
+              <div id="admin-products-list" class="admin-products-grid"></div>
+            </div>
+          </div>
+
+          <!-- TAB 3: BANNER MANAGEMENT -->
+          <div id="admin-tab-banners" class="admin-tab-panel hidden">
+            <div class="admin-page-head">
+              <div>
+                <h1 class="admin-page-title">ব্যানার ব্যবস্থাপনা (16:9)</h1>
+                <p class="admin-page-desc">হোমপেজের প্রচারমূলক ব্যানার আপলোড, পরিবর্তন অথবা মুছে ফেলুন</p>
+              </div>
+            </div>
+
+            <div class="admin-card">
+              <div class="admin-card-head">
+                <h2 id="banner-form-heading">নতুন ব্যানার যোগ বা পরিবর্তন করুন</h2>
+                <button type="button" id="cancel-edit-banner-btn" class="text-link-gold hidden">বাতিল</button>
+              </div>
+
+              <form id="admin-banner-form" class="admin-form" novalidate>
+                <input type="hidden" id="banner-edit-id" value="" />
+                <div class="form-grid-2">
+                  <div class="form-group">
+                    <label for="banner-title-input" class="form-label">ব্যানার শিরোনাম (ঐচ্ছিক)</label>
+                    <input type="text" id="banner-title-input" class="form-control" placeholder="যেমন: ঈদ ও উৎসবের বিশেষ সংগ্রহ" maxlength="120" />
+                  </div>
+                  <div class="form-group">
+                    <label for="banner-subtitle-input" class="form-label">উপ-শিরোনাম (ঐচ্ছিক)</label>
+                    <input type="text" id="banner-subtitle-input" class="form-control" placeholder="যেমন: নতুন কালেকশন" maxlength="240" />
+                  </div>
+                </div>
+
+                <div class="form-grid-2">
+                  <div class="form-group">
+                    <label for="banner-image-file" class="form-label">16:9 ব্যানার আপলোড (ডিভাইস থেকে)</label>
+                    <input type="file" id="banner-image-file" class="form-control" accept="image/*" />
+                    <small id="banner-upload-status" class="form-hint">অথবা নিচে ব্যানার ইমেজ URL দিন</small>
+                  </div>
+                  <div class="form-group">
+                    <label for="banner-image-url" class="form-label">ব্যানার ছবির URL *</label>
+                    <input type="text" id="banner-image-url" class="form-control" placeholder="https://... বা /src/assets/images/..." required maxlength="250000" />
+                    <div class="preset-image-row">
+                      <button type="button" class="preset-chip" data-banner-preset="./src/assets/images/slyshop_hero_banner_1797457461157.jpg">ডিফল্ট স্টুডিও ব্যানার</button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label class="check-item">
+                    <input type="checkbox" id="banner-active-input" checked /> হোমপেজে সক্রিয় রাখুন
+                  </label>
+                </div>
+
+                <button type="submit" id="save-banner-btn" class="btn-primary-gold">
+                  ব্যানার সেভ করুন
+                </button>
+              </form>
+            </div>
+
+            <div class="admin-card">
+              <div class="admin-card-head">
+                <h2>ব্যানার তালিকা</h2>
+              </div>
+              <div id="admin-banners-list" class="admin-banners-grid"></div>
+            </div>
+          </div>
+
+          <!-- TAB 4: ORDER MANAGEMENT -->
+          <div id="admin-tab-orders" class="admin-tab-panel hidden">
+            <div class="admin-page-head">
+              <div>
+                <h1 class="admin-page-title">অর্ডার ব্যবস্থাপনা</h1>
+                <p class="admin-page-desc">ক্রেতাদের সকল অর্ডার, ঠিকানা, পেমেন্ট ও ডেলিভারি স্ট্যাটাস পরিচালনা করুন</p>
+              </div>
+              <div class="admin-head-actions">
+                <label for="order-status-filter" class="sr-only">স্ট্যাটাস ফিল্টার</label>
+                <select id="order-status-filter" class="form-control form-control-sm">
+                  <option value="সব">সব অর্ডার</option>
+                  <option value="নতুন অর্ডার">নতুন অর্ডার</option>
+                  <option value="নিশ্চিত করা হয়েছে">নিশ্চিত করা হয়েছে</option>
+                  <option value="পাঠানো হয়েছে">পাঠানো হয়েছে</option>
+                  <option value="ডেলিভারি সম্পন্ন">ডেলিভারি সম্পন্ন</option>
+                  <option value="বাতিল">বাতিল</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="admin-card">
+              <div id="admin-orders-list" class="table-responsive"></div>
+            </div>
+          </div>
+
+          <!-- TAB 5: WEBSITE SETTINGS & FIREBASE CONFIG -->
+          <div id="admin-tab-settings" class="admin-tab-panel hidden">
+            <div class="admin-page-head">
+              <div>
+                <h1 class="admin-page-title">ওয়েবসাইট ও Firebase সেটিংস</h1>
+                <p class="admin-page-desc">দোকানের নাম, WhatsApp নাম্বার, ডেলিভারি চার্জ ও ফুটার তথ্য আপডেট করুন</p>
+              </div>
+            </div>
+
+            <div class="admin-card">
+              <div class="admin-card-head">
+                <h2>স্টোর সেটিংস</h2>
+              </div>
+              <form id="admin-settings-form" class="admin-form" novalidate>
+                <div class="form-grid-2">
+                  <div class="form-group">
+                    <label for="set-store-name" class="form-label">দোকানের নাম *</label>
+                    <input type="text" id="set-store-name" class="form-control" value="SLY SHOP" required maxlength="80" />
+                  </div>
+                  <div class="form-group">
+                    <label for="set-whatsapp" class="form-label">WhatsApp নাম্বার *</label>
+                    <input type="text" id="set-whatsapp" class="form-control tabular-nums" value="01343030051" required maxlength="20" />
+                  </div>
+                </div>
+
+                <div class="form-grid-2">
+                  <div class="form-group">
+                    <label for="set-inside-dhaka" class="form-label">ঢাকার ভিতরে ডেলিভারি চার্জ (টাকা) *</label>
+                    <input type="number" id="set-inside-dhaka" class="form-control tabular-nums" value="70" min="0" max="2000" required />
+                  </div>
+                  <div class="form-group">
+                    <label for="set-outside-dhaka" class="form-label">ঢাকার বাইরে ডেলিভারি চার্জ (টাকা) *</label>
+                    <input type="number" id="set-outside-dhaka" class="form-control tabular-nums" value="130" min="0" max="2000" required />
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="set-footer-about" class="form-label">ফুটার ব্র্যান্ড পরিচিতি</label>
+                  <textarea id="set-footer-about" class="form-control" rows="2" maxlength="500">SLY SHOP বাংলাদেশের অন্যতম বিশ্বস্ত ও প্রিমিয়াম ফ্যাশন ব্র্যান্ড। আধুনিক রুচি, আভিজাত্য এবং সর্বোচ্চ মানের কাপড়ের নিশ্চয়তায় আমরা অঙ্গীকারবদ্ধ।</textarea>
+                </div>
+
+                <div class="form-group">
+                  <label for="set-footer-address" class="form-label">ফুটার ঠিকানা</label>
+                  <input type="text" id="set-footer-address" class="form-control" value="সিলেট, মৌলভীবাজার, জুড়ী" maxlength="200" />
+                </div>
+
+                <button type="submit" id="save-settings-btn" class="btn-primary-gold">
+                  সেটিংস সংরক্ষণ করুন
+                </button>
+              </form>
+            </div>
+
+            <!-- Firebase Configuration & GitHub Pages Setup Guide -->
+            <div class="admin-card">
+              <div class="admin-card-head">
+                <h2>Firebase কনফিগারেশন ও স্ট্যাটাস</h2>
+              </div>
+              <div class="firebase-setup-info">
+                <div class="setup-kv-grid">
+                  <div class="setup-kv">
+                    <span class="setup-k">Firebase Project ID</span>
+                    <code id="fb-info-project" class="setup-v">লোড হচ্ছে...</code>
+                  </div>
+                  <div class="setup-kv">
+                    <span class="setup-k">Firestore Database ID</span>
+                    <code id="fb-info-db" class="setup-v">লোড হচ্ছে...</code>
+                  </div>
+                  <div class="setup-kv">
+                    <span class="setup-k">Storage Bucket</span>
+                    <code id="fb-info-bucket" class="setup-v">লোড হচ্ছে...</code>
+                  </div>
+                  <div class="setup-kv">
+                    <span class="setup-k">অনুমোদিত Google Admin</span>
+                    <code class="setup-v">slyshopuk@gmail.com</code>
+                  </div>
+                </div>
+                <p class="setup-note">
+                  সংগ্রহসমূহ: <code>products</code>, <code>orders</code>, <code>banners</code>, <code>settings</code>, <code>admins</code>। GitHub Pages-এ সরাসরি আপলোডের জন্য রুট ডিরেক্টরিতে <code>index.html</code>, <code>style.css</code>, <code>script.js</code> এবং আপনার <code>firebase-applet-config.json</code> রাখুন।
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script type="module" src="script.js"></script>
+  </body>
+                </html>
